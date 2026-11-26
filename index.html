@@ -827,25 +827,88 @@
       <span class="eyebrow">מספרים עליי</span>
       <h2>אנשים שכבר עשו את הצעד הראשון</h2>
     </div>
-    <div class="mslider" data-mslider data-interval="1500" data-label="מעבר בין המלצות">
-      <div class="testi-grid ms-track">
-        <div class="testi reveal">
-          <div class="stars">★★★★★</div>
-          <p>"אווירה נעימה, שירות מקצועי ומדהים, וכיוון ברור להצלחה. אלון יודע להקשיב באמת - ומהמפגש הראשון הרגשתי שמישהו סוף-סוף רואה אותי."</p>
-          <div class="t-name">מירי דרורי<small>ליווי אישי</small></div>
-        </div>
-        <div class="testi reveal d1">
-          <div class="stars">★★★★★</div>
-          <p>"הגעתי תקוע, בלי לדעת מה אני רוצה מהחיים. אחרי כמה מפגשים התחלתי לראות דברים אחרת - היום אני יודע לאן אני הולך ולמה."</p>
-          <div class="t-name">לקוח, שנות ה-20 שלו<small>אימון אישי אחרי צבא</small></div>
-        </div>
-        <div class="testi reveal d2">
-          <div class="stars">★★★★★</div>
-          <p>"הבן שלנו קיבל כלים לוויסות רגשי שאנחנו רואים בבית כל יום. אלון דיבר אליו בגובה העיניים, והשינוי הורגש כבר אחרי זמן קצר."</p>
-          <div class="t-name">הורים לנער בן 15<small>טיפול רגשי לנוער</small></div>
+    <div class="tcar" id="home-testi">
+      <div class="tcar-view">
+        <div class="tcar-track">
+          <div class="testi">
+            <div class="stars">★★★★★</div>
+            <p>"אווירה נעימה, שירות מקצועי ומדהים, וכיוון ברור להצלחה. אלון יודע להקשיב באמת - ומהמפגש הראשון הרגשתי שמישהו סוף-סוף רואה אותי."</p>
+            <div class="t-name">מירי ד.<small>ליווי אישי</small></div>
+          </div>
+          <div class="testi">
+            <div class="stars">★★★★★</div>
+            <p>"הגעתי תקוע, בלי לדעת מה אני רוצה מהחיים. אחרי כמה מפגשים התחלתי לראות דברים אחרת - היום אני יודע לאן אני הולך ולמה."</p>
+            <div class="t-name">שי ל.<small>אימון אישי אחרי צבא</small></div>
+          </div>
+          <div class="testi">
+            <div class="stars">★★★★★</div>
+            <p>"הבן שלנו קיבל כלים לוויסות רגשי שאנחנו רואים בבית כל יום. אלון דיבר אליו בגובה העיניים, והשינוי הורגש כבר אחרי זמן קצר."</p>
+            <div class="t-name">ליאת ודני ש.<small>טיפול רגשי לנוער</small></div>
+          </div>
+          <div class="testi">
+            <div class="stars">★★★★★</div>
+            <p>"זכיתי להיות נוכחת בסדנה שהעברתם - שילוב של מקצועיות, רגישות ולב גדול. מרחב של הקשבה ופתיחות שגרם לי להרגיש שאני מסוגלת ליצור שינוי אמיתי בזוגיות ובחיים. ממליצה מכל הלב."</p>
+            <div class="t-name">שירן נ.<small>סדנה</small></div>
+          </div>
+          <div class="testi">
+            <div class="stars">★★★★★</div>
+            <p>"היה לי מדהים בסדנה, חוויה שכל זוג או מי שלפני זוגיות חייב לעבור. הלימוד העצמי והזוגי הוא ערך מוסף שאני לוקחת איתי מעכשיו והלאה. תודה על ההקשבה וההנחיה לאורך המסע."</p>
+            <div class="t-name">נועם ג.<small>סדנה</small></div>
+          </div>
+          <div class="testi">
+            <div class="stars">★★★★★</div>
+            <p>"האנרגיה, הקבלה ובחירת המילים המדויקת נתנו לבן שלי ביטחון ואמון, והוא נפתח כמו שלא קרה בעבר ויצא עם אור בעיניים. גם הסדנה ברחובות הייתה נפלאה וחשובה. תודה מכל הלב."</p>
+            <div class="t-name">רות ל.<small>טיפול רגשי לנוער</small></div>
+          </div>
         </div>
       </div>
+      <div class="tcar-dots" role="tablist" aria-label="מעבר בין המלצות"></div>
     </div>
+    <style>
+    #home-testi{position:relative}
+    #home-testi .tcar-view{overflow:hidden}
+    #home-testi .tcar-track{display:flex;gap:24px;transition:transform .55s cubic-bezier(.4,.1,.2,1);will-change:transform}
+    #home-testi .tcar-track>.testi{flex:0 0 calc((100% - 48px)/3);margin:0}
+    #home-testi .tcar-dots{display:flex;justify-content:center;gap:9px;margin-top:22px}
+    #home-testi .tcar-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#3E5349;opacity:.28;cursor:pointer;transition:opacity .25s,transform .25s}
+    #home-testi .tcar-dots button:hover{opacity:.55}
+    #home-testi .tcar-dots button.on{opacity:1;transform:scale(1.25);background:#F2C24E}
+    @media (max-width:860px){#home-testi .tcar-track{gap:18px}#home-testi .tcar-track>.testi{flex-basis:calc((100% - 18px)/2)}}
+    @media (max-width:560px){#home-testi .tcar-track>.testi{flex-basis:100%}}
+    @media (prefers-reduced-motion:reduce){#home-testi .tcar-track{transition:none}}
+    </style>
+    <script>
+    (function(){
+      var car=document.getElementById('home-testi');
+      if(!car)return;
+      var track=car.querySelector('.tcar-track');
+      var dotsWrap=car.querySelector('.tcar-dots');
+      var cards=Array.prototype.slice.call(track.children);
+      var n=cards.length;
+      var rtl=getComputedStyle(document.documentElement).direction==='rtl';
+      var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      var idx=0,pv=3,timer=null;
+      function perView(){var w=window.innerWidth;return w<=560?1:(w<=860?2:3);}
+      function maxIdx(){return Math.max(0,n-pv);}
+      function stepPx(){var g=parseFloat(getComputedStyle(track).columnGap||getComputedStyle(track).gap)||0;return cards[0].getBoundingClientRect().width+g;}
+      function move(){var dir=rtl?1:-1;track.style.transform='translateX('+(dir*idx*stepPx())+'px)';}
+      function mark(){var b=dotsWrap.children;for(var k=0;k<b.length;k++){var on=k===idx;b[k].classList.toggle('on',on);b[k].setAttribute('aria-selected',on?'true':'false');}}
+      function go(i){idx=i<0?0:(i>maxIdx()?maxIdx():i);move();mark();}
+      function next(){go(idx>=maxIdx()?0:idx+1);}
+      function stop(){if(timer){clearInterval(timer);timer=null;}}
+      function play(){stop();if(reduce||n<=pv)return;timer=setInterval(next,4800);}
+      function rest(){stop();play();}
+      function dots(){dotsWrap.innerHTML='';var pages=maxIdx()+1;for(var i=0;i<pages;i++){(function(i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','המלצות '+(i+1)+' מתוך '+pages);b.addEventListener('click',function(){go(i);rest();});dotsWrap.appendChild(b);})(i);}}
+      function build(){pv=perView();if(idx>maxIdx())idx=maxIdx();dots();move();mark();}
+      build();play();
+      car.addEventListener('mouseenter',stop);
+      car.addEventListener('mouseleave',play);
+      track.addEventListener('touchstart',stop,{passive:true});
+      track.addEventListener('touchend',rest,{passive:true});
+      document.addEventListener('visibilitychange',function(){document.hidden?stop():play();});
+      var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){var old=pv;pv=perView();if(pv!==old){idx=Math.min(idx,maxIdx());dots();}move();mark();},150);});
+    })();
+    </script>
   </div>
 </section>
 
@@ -1282,6 +1345,7 @@
 </div>
 
 <!-- ?v= is the only cache-buster we have: .htaccess caches js/css for a year -->
+<script src="js/promo.js?v=2"></script>
 <script src="js/site.js?v=6"></script>
 </body>
 </html>
