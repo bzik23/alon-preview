@@ -156,10 +156,14 @@
   .page-hero.hero-media .anchor-chips{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;margin-inline:auto}
   .page-hero.hero-media .hero-figure img{max-height:260px}
 }
-/* === NLP example box: arrow centered between the two texts, both bold, equal spacing — scoped to this page === */
-#nlp .gap-grid{margin-block:36px}
-#nlp .gap-from{font-weight:700}
-@media(min-width:641px){#nlp .gap-from{text-align:left}}
+/* === NLP example box: centered cluster, both bold, equal spacing — scoped to this page === */
+#nlp .section-head{margin-bottom:0}
+#nlp .section-head > :last-child{margin-bottom:0}
+#nlp .gap-grid{margin:40px auto}
+#nlp .gap-grid + p{margin-top:0}
+#nlp .gap-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px}
+#nlp .gap-from{font-weight:700;flex:0 1 auto;text-align:center}
+#nlp .gap-to{flex:0 1 500px;text-align:center}
 </style>
 </head>
 <body>
