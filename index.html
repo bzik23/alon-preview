@@ -898,7 +898,7 @@
       function stop(){if(timer){clearInterval(timer);timer=null;}}
       function play(){stop();if(reduce||n<=pv)return;timer=setInterval(next,4800);}
       function rest(){stop();play();}
-      function dots(){dotsWrap.innerHTML='';var pages=maxIdx()+1;for(var i=0;i<pages;i++){(function(i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','המלצות '+(i+1)+' מתוך '+pages);b.addEventListener('click',function(){go(i);rest();});dotsWrap.appendChild(b);})(i);}}
+      function dots(){dotsWrap.innerHTML='';var pages=maxIdx()+1;for(var i=0;i<pages;i++){(function(i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label',(dotsWrap.getAttribute('aria-label')||'')+' '+(i+1)+' / '+pages);b.addEventListener('click',function(){go(i);rest();});dotsWrap.appendChild(b);})(i);}}
       function build(){pv=perView();if(idx>maxIdx())idx=maxIdx();dots();move();mark();}
       build();play();
       car.addEventListener('mouseenter',stop);
