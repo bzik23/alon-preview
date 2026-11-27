@@ -1342,7 +1342,7 @@ a.f-cred-mark:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
    each row holds the sentence people arrive with and the one they want to
    leave with. the page is rtl, so the first grid column sits on the right and
    the arrow between them has to point left (←) to read as forward motion. */
-.gap-grid{display:grid;gap:16px;max-width:940px;margin-inline:auto}
+.gap-grid{display:grid;gap:16px;max-width:940px;margin:40px auto}
 .gap-row{
   display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;
   background:var(--white);border-radius:var(--radius-sm);padding:18px 22px;
