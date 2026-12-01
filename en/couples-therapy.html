@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=24">
+<link rel="stylesheet" href="../css/style.css?v=25">
 <link rel="stylesheet" href="../css/i18n.css?v=1">
 <script type="application/ld+json">
 {
@@ -198,6 +198,16 @@
   .page-hero.hero-media .anchor-chips{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;margin-inline:auto}
   .page-hero.hero-media .hero-figure img{max-height:260px}
 }
+/* === NLP example box: centered cluster, both bold, equal spacing — scoped to this page === */
+#nlp .section-head{margin-bottom:0}
+#nlp .section-head > :last-child{margin-bottom:0}
+#nlp .gap-grid{margin:40px auto}
+#nlp .gap-grid + p{margin-top:0}
+.gap-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px}
+.gap-from{font-weight:700;flex:0 1 auto;text-align:center}
+.gap-to{flex:0 1 500px;text-align:center}
+/* lead-in sentence between the cards grid and the gap table: breathe above too */
+#communication .svc-grid + p{margin-top:40px}
 </style>
 </head>
 <body>
@@ -748,6 +758,7 @@
 </div>
 
 <!-- ?v= is the only cache-buster we have: .htaccess caches js/css for a year -->
+<script src="../js/promo.js?v=2"></script>
 <script src="../js/site-en.js?v=6"></script>
 </body>
 </html>
