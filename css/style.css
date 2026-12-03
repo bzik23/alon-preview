@@ -1173,13 +1173,19 @@ body.sub-open{overflow:hidden}
 .site-footer ul a{color:#CBD8CF;font-size:.95rem;transition:.2s}
 .site-footer ul a:hover{color:#fff;padding-inline-start:4px}
 .footer-contact li{display:flex;gap:10px;margin-bottom:12px;font-size:.95rem;align-items:center}
-.footer-social{display:flex;gap:10px;margin-top:16px}
+.footer-social{display:flex;gap:12px;margin-top:14px}
 .footer-social a{
-  width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);
-  display:flex;align-items:center;justify-content:center;transition:.2s;
+  width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .2s,box-shadow .2s,filter .2s;
 }
-.footer-social a:hover{background:var(--sage-deep)}
-.footer-social svg{width:18px;height:18px;fill:#fff}
+.footer-social svg{width:20px;height:20px;fill:#fff}
+.footer-social a.fs-fb{background:#1877F2}
+.footer-social a.fs-wa{background:#25D366}
+.footer-social a.fs-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.footer-social a:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.28);filter:brightness(1.06)}
+.footer-follow{margin-top:26px}
+.footer-follow h4{margin-bottom:12px}
 .waze-btn{
   display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2E3D37 !important;
   border-radius:999px;padding:8px 18px;font-weight:800;font-size:.88rem;margin-top:4px;transition:.2s;
