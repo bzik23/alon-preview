@@ -137,7 +137,7 @@ h3{font-size:1.25rem}
 .main-nav .nav-cta a{background:var(--sage-deep);color:#fff;padding:10px 22px}
 .main-nav .nav-cta a:hover{background:#4c6357}
 /* enlarge top-level categories on desktop only (full nav shows >=1281px; mobile drawer keeps .95rem) */
-@media(min-width:1281px){.main-nav > ul > li > a{font-size:1.18rem}}
+@media(min-width:1281px){.main-nav > ul > li > a{font-size:1.1rem}}
 
 /* dropdown - premium panel */
 .has-sub{position:relative}
