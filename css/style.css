@@ -1165,14 +1165,14 @@ body.sub-open{overflow:hidden}
 /* ---------- footer ---------- */
 .site-footer{background:#2E3D37;color:#CBD8CF;padding:60px 0 0;margin-top:0;position:relative}
 .footer-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.15fr 1fr;gap:30px;padding-bottom:44px}
-.site-footer h4{color:#fff;font-size:1.05rem;margin-bottom:16px}
+.site-footer h4{color:#fff;font-size:1.18rem;margin-bottom:16px}
 .site-footer .f-logo{font-family:var(--font-head);font-size:1.4rem;color:#fff;font-weight:700;margin-bottom:6px}
-.site-footer .f-sub{color:var(--sage);font-size:.85rem;font-weight:600;margin-bottom:14px}
-.site-footer p{font-size:.92rem;color:#AEBFB4}
+.site-footer .f-sub{color:var(--sage);font-size:.95rem;font-weight:600;margin-bottom:14px}
+.site-footer p{font-size:1.02rem;color:#AEBFB4}
 .site-footer ul li{margin-bottom:10px}
-.site-footer ul a{color:#CBD8CF;font-size:.95rem;transition:.2s}
+.site-footer ul a{color:#CBD8CF;font-size:1.05rem;transition:.2s}
 .site-footer ul a:hover{color:#fff;padding-inline-start:4px}
-.footer-contact li{display:flex;gap:10px;margin-bottom:12px;font-size:.95rem;align-items:center}
+.footer-contact li{display:flex;gap:10px;margin-bottom:12px;font-size:1.05rem;align-items:center}
 .footer-social{display:flex;gap:12px;margin-top:14px}
 .footer-social a{
   width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);
@@ -1206,7 +1206,7 @@ body.sub-open{overflow:hidden}
 .form-status.is-ok{color:var(--sage-deep)}
 .form-status.is-err{color:#B4442F}
 .f-creds{margin-top:22px}
-.f-creds-title{display:block;font-size:.75rem;font-weight:700;letter-spacing:.04em;color:#7E9086;margin-bottom:9px}
+.f-creds-title{display:block;font-size:.85rem;font-weight:700;letter-spacing:.04em;color:#7E9086;margin-bottom:9px}
 .f-creds-row{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
 .f-cred-mark{flex:0 0 auto;display:block;opacity:.9;transition:opacity .2s,transform .2s}
 .f-cred-mark img{display:block;width:auto;height:52px}
@@ -1217,7 +1217,7 @@ a.f-cred-mark{padding:5px;margin:-5px;border-radius:12px}
 a.f-cred-mark:hover,a.f-cred-mark:focus-visible{opacity:1;transform:translateY(-2px);background:rgba(255,255,255,.09)}
 a.f-cred-mark:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
 .fb-credit{margin-inline-start:auto;font-size:.8rem;color:#71837A}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 0;font-size:.85rem;color:#8FA096}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:16px 0;font-size:.95rem;color:#8FA096}
 .fb-inner{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:8px 22px}
 .fb-links{display:flex;align-items:center;gap:12px}
 .fb-links span{opacity:.5}
