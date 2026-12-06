@@ -131,7 +131,7 @@ h3{font-size:1.25rem}
 .main-nav ul{display:flex;align-items:center;gap:6px}
 .main-nav a{
   display:block;padding:9px 11px;border-radius:999px;font-weight:600;
-  color:var(--ink);font-size:.95rem;transition:.2s;
+  color:var(--ink);font-size:1.05rem;transition:.2s;
 }
 .main-nav a:hover,.main-nav li.active > a{background:var(--sage-soft);color:var(--sage-deep)}
 .main-nav .nav-cta a{background:var(--sage-deep);color:#fff;padding:10px 22px}
