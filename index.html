@@ -671,6 +671,7 @@
             <li>התמודדות עם לחץ</li>
             <li>ביטחון עצמי ומשברים</li>
             <li>פוביות ופחדים</li>
+            <li>זוגיות רעילה</li>
           </ul>
           <span class="card-link">לפרטים מלאים</span>
         </div>
@@ -1350,5 +1351,222 @@
 <!-- ?v= is the only cache-buster we have: .htaccess caches js/css for a year -->
 <script src="js/promo.js?v=2"></script>
 <script src="js/site.js?v=6"></script>
+<!-- HANUKKA-POPUP-2026 start | פופאפ חנוכה זמני, עמוד הבית בלבד, נדלק אחרי 4 שניות ומתכבה אוטומטית ביום שישי 11.12.26 בשעה 12:00. הכל scoped ל-#hnkModal; להסרה אחרי החג: למחוק מ-start עד end. -->
+<style>
+#hnkModal{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;
+  padding:18px;background:rgba(22,33,24,.55);-webkit-backface-visibility:hidden}
+#hnkModal.hnk-on{display:flex}
+body.hnk-open{overflow:hidden}
+#hnkModal *{box-sizing:border-box}
+#hnkModal .hnk-card{direction:rtl;text-align:center;position:relative;width:100%;max-width:468px;
+  max-height:94vh;overflow-y:auto;background:#F5ECDE;border-radius:22px;
+  box-shadow:0 24px 70px rgba(20,30,20,.45);font-family:inherit;
+  transform:translateY(14px) scale(.98);opacity:0;transition:transform .32s ease,opacity .32s ease;
+  -webkit-overflow-scrolling:touch}
+#hnkModal.hnk-on .hnk-card{transform:none;opacity:1}
+#hnkModal .hnk-top{position:relative;line-height:0}
+#hnkModal .hnk-top img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;border-radius:22px 22px 0 0}
+#hnkModal .hnk-x{position:absolute;top:12px;left:12px;width:40px;height:40px;border:0;border-radius:50%;
+  background:rgba(255,255,255,.82);color:#2b3c23;font-size:20px;line-height:40px;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.18);transition:background .2s,transform .2s;z-index:2}
+#hnkModal .hnk-x:hover{background:#fff;transform:scale(1.06)}
+#hnkModal .hnk-body{padding:14px 30px 26px}
+#hnkModal .hnk-eyebrow{color:#5F7A6A;font-weight:700;font-size:.98rem;margin:2px 0 8px}
+#hnkModal .hnk-title{font-family:var(--font-head,inherit);color:#27391f;font-weight:800;
+  font-size:1.72rem;line-height:1.22;margin:0 0 10px}
+#hnkModal .hnk-sub{color:#5C6B64;font-size:1rem;line-height:1.5;margin:0 0 18px}
+#hnkModal .hnk-offer{font-family:var(--font-head,inherit);color:#27391f;font-weight:800;
+  font-size:1.34rem;line-height:1.5;margin:0 0 16px}
+#hnkModal .hnk-mark{background:linear-gradient(104deg,rgba(242,194,78,0) 0,rgba(242,194,78,.62) 5%,rgba(242,194,78,.58) 95%,rgba(242,194,78,0) 100%);
+  border-radius:6px;padding:0 .18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#hnkModal .hnk-lead{color:#5C6B64;font-size:.98rem;line-height:1.55;margin:0 0 20px}
+#hnkModal .hnk-form{margin:0}
+#hnkModal .hnk-field{display:block;width:100%;text-align:right;direction:rtl;font-family:inherit;
+  font-size:1.02rem;color:#33443E;background:#fff;border:1px solid #d6c7a6;border-radius:12px;
+  padding:14px 16px;margin:0 0 12px;transition:border-color .2s,box-shadow .2s}
+#hnkModal .hnk-field::placeholder{color:#9a9183;opacity:1;text-align:right}
+#hnkModal .hnk-field:focus{outline:none;border-color:#5F7A6A;box-shadow:0 0 0 3px rgba(95,122,106,.18)}
+#hnkModal .hnk-field[aria-invalid=true]{border-color:#c0492f;box-shadow:0 0 0 3px rgba(192,73,47,.14)}
+#hnkModal .hnk-btn{display:block;width:100%;border:0;cursor:pointer;font-family:var(--font-head,inherit);
+  font-weight:800;font-size:1.16rem;color:#fff;background:#526E4C;border-radius:12px;padding:16px 18px;
+  margin:4px 0 12px;transition:background .2s,transform .15s}
+#hnkModal .hnk-btn:hover{background:#445c3f;transform:translateY(-1px)}
+#hnkModal .hnk-btn:disabled{opacity:.7;cursor:default;transform:none}
+#hnkModal .hnk-perks{color:#5F7A6A;font-weight:600;font-size:.9rem;margin:0 0 14px}
+#hnkModal .hnk-err{color:#c0492f;font-size:.9rem;margin:0 0 10px;font-weight:600}
+#hnkModal .hnk-rule{border:0;border-top:1px solid #e0d4bd;margin:4px 0 12px}
+#hnkModal .hnk-fine{color:#8a7f6c;font-size:.82rem;line-height:1.5;margin:0}
+#hnkModal .hnk-consent{color:#9a9080;font-size:.74rem;line-height:1.45;margin:10px 0 0}
+#hnkModal .hnk-consent a{color:#5F7A6A;text-decoration:underline}
+#hnkModal .hnk-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#hnkModal .hnk-done{padding:30px 30px 34px;text-align:center}
+#hnkModal .hnk-done .hnk-ok{width:60px;height:60px;border-radius:50%;background:#e4efe2;color:#3f7a4e;
+  font-size:30px;line-height:60px;margin:0 auto 14px}
+#hnkModal .hnk-done h3{font-family:var(--font-head,inherit);color:#27391f;font-size:1.3rem;margin:0 0 8px}
+#hnkModal .hnk-done p{color:#5C6B64;font-size:1rem;margin:0 0 18px;line-height:1.5}
+#hnkModal .hnk-done button{border:1px solid #5F7A6A;background:transparent;color:#5F7A6A;font-weight:700;
+  font-family:inherit;font-size:1rem;border-radius:999px;padding:10px 28px;cursor:pointer}
+#hnkModal .hnk-done button:hover{background:#5F7A6A;color:#fff}
+@media(max-width:520px){
+  #hnkModal{padding:10px}
+  #hnkModal .hnk-body{padding:12px 20px 22px}
+  #hnkModal .hnk-title{font-size:1.46rem}
+  #hnkModal .hnk-offer{font-size:1.16rem}
+  #hnkModal .hnk-sub,#hnkModal .hnk-lead{font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){
+  #hnkModal .hnk-card{transition:none;transform:none;opacity:1}
+}
+</style>
+
+<div id="hnkModal" hidden>
+  <div class="hnk-card" role="dialog" aria-modal="true" aria-labelledby="hnkTitle" tabindex="-1">
+    <div class="hnk-top">
+      <img src="assets/hanukkah-menorah.jpg" alt="" aria-hidden="true" width="1230" height="330" loading="lazy" decoding="async">
+      <button type="button" class="hnk-x" data-hnk-close aria-label="סגירת החלון">&#10005;</button>
+    </div>
+    <div class="hnk-body">
+      <form class="hnk-form" id="hnkForm" action="contact.php" method="post" novalidate>
+        <p class="hnk-eyebrow">מתנה מיוחדת לכבוד חג החנוכה</p>
+        <h2 class="hnk-title" id="hnkTitle">בחנוכה הזה, תנו מקום לאור שבכם</h2>
+        <p class="hnk-sub">לפעמים כל מה שצריך כדי להתחיל שינוי הוא צעד אחד קטן.</p>
+        <p class="hnk-offer">לכבוד החג, אני מזמין <span class="hnk-mark">8 אנשים</span> למפגש NLP אישי <span class="hnk-mark">של 30 דקות במתנה!</span></p>
+        <p class="hnk-lead">הזדמנות להכיר, לשתף במה שמעסיק אתכם, להתנסות בכלים מעולם ה-NLP ולבחון יחד את הדרך לשינוי.</p>
+
+        <input class="hnk-field" id="hnk-name" name="name" type="text" required autocomplete="name" placeholder="שם מלא">
+        <input class="hnk-field" id="hnk-phone" name="phone" type="tel" required autocomplete="tel" placeholder="מספר טלפון">
+
+        <input type="hidden" name="form" value="hanukkah">
+        <input type="hidden" name="topic" value="פופאפ חנוכה 2026">
+        <input type="hidden" name="consent" value="1">
+        <div class="hnk-hp" aria-hidden="true"><label>אל תמלאו שדה זה<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <p class="hnk-err" role="alert" hidden></p>
+        <button type="submit" class="hnk-btn">אני רוצה לעשות את הצעד הראשון</button>
+        <p class="hnk-perks">ללא עלות וללא התחייבות | בקליניקה ברחובות או בזום</p>
+        <hr class="hnk-rule">
+        <p class="hnk-fine">ההרשמה עד סוף חג החנוכה או עד למילוי המקומות. מימוש ההטבה לאחר החג, בתיאום מראש.</p>
+        <p class="hnk-consent">בשליחת הפרטים אני מאשר/ת שאלון יחזור אליי ואת <a href="privacy" target="_blank" rel="noopener">מדיניות הפרטיות</a>.</p>
+      </form>
+
+      <div class="hnk-done" hidden>
+        <div class="hnk-ok" aria-hidden="true">&#10003;</div>
+        <h3>תודה על פנייתכם!</h3>
+        <p>אלון יחזור אליכם בהקדם.</p>
+        <button type="button" data-hnk-close>סגירה</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var modal=document.getElementById('hnkModal');
+  if(!modal) return;
+  var card=modal.querySelector('.hnk-card'),
+      form=document.getElementById('hnkForm'),
+      done=modal.querySelector('.hnk-done'),
+      err=modal.querySelector('.hnk-err'),
+      nameEl=document.getElementById('hnk-name'),
+      phoneEl=document.getElementById('hnk-phone'),
+      hp=modal.querySelector('.hnk-hp input'),
+      btn=form.querySelector('button[type=submit]'),
+      btnText=btn?btn.textContent:'';
+  var KEY='alon-hanuka-2026';
+  var DELAY=4000;
+  var UNTIL=new Date('2026-12-11T12:00:00+02:00');  // מתכבה ביום שישי בצהריים
+  var qs=location.search;
+  var demo=/[?&]hnk=demo(&|$)/.test(qs);
+  // בפריוויו (github.io) ו-file:// אין PHP - משדרים הצלחה כדי להדגים את החוויה
+  var NOPHP=location.protocol==='file:'||/github\.io$/i.test(location.hostname);
+  var openedAt=0, loadedAt=Date.now(), lastFocus=null;
+
+  function seen(){try{return localStorage.getItem(KEY)==='1';}catch(e){return true;}}
+  function burn(){try{localStorage.setItem(KEY,'1');}catch(e){}}
+  if(/[?&]hnk=reset(&|$)/.test(qs)){try{localStorage.removeItem(KEY);}catch(e){}}
+
+  function open(){
+    if(!modal.hidden) return;
+    // לא להתנגש עם פופאפ היציאה של הסמינר אם הוא פתוח
+    var sem=document.getElementById('semModal');
+    if(sem&&!sem.hidden) return;
+    lastFocus=document.activeElement;
+    modal.hidden=false;
+    document.body.classList.add('hnk-open');
+    requestAnimationFrame(function(){modal.classList.add('hnk-on');});
+    openedAt=Date.now();
+    setTimeout(function(){card.focus();},60);
+    if(!demo) burn();
+  }
+  function close(){
+    modal.classList.remove('hnk-on');
+    document.body.classList.remove('hnk-open');
+    setTimeout(function(){
+      modal.hidden=true;
+      form.hidden=false; done.hidden=true; err.hidden=true;
+      form.classList.remove('busy'); form.reset();
+      nameEl.removeAttribute('aria-invalid'); phoneEl.removeAttribute('aria-invalid');
+    },300);
+    if(lastFocus&&lastFocus.focus) lastFocus.focus();
+  }
+
+  modal.querySelectorAll('[data-hnk-close]').forEach(function(b){b.addEventListener('click',close);});
+  modal.addEventListener('click',function(e){if(e.target===modal) close();});
+  document.addEventListener('keydown',function(e){
+    if(modal.hidden) return;
+    if(e.key==='Escape'){close();return;}
+    if(e.key!=='Tab') return;
+    var f=[].slice.call(card.querySelectorAll('button,input,a[href],[tabindex]:not([tabindex="-1"])'))
+      .filter(function(el){return el.offsetParent!==null&&!el.disabled;});
+    if(!f.length) return;
+    var first=f[0], last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  });
+
+  function fail(msg,field){
+    err.textContent=msg; err.hidden=false;
+    if(field){field.setAttribute('aria-invalid','true');field.focus();}
+  }
+  function succeed(){
+    form.hidden=true; done.hidden=false;
+    done.querySelector('button').focus();
+    if(typeof gtag==='function'){
+      gtag('event','generate_lead',{form:'hanukkah',value:0,currency:'ILS'});
+    }
+  }
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    err.hidden=true;
+    nameEl.removeAttribute('aria-invalid'); phoneEl.removeAttribute('aria-invalid');
+    if(hp&&hp.value) return;                          // honeypot
+    if(nameEl.value.trim().length<2) return fail('נשמח לדעת איך לפנות אליכם - נא למלא שם מלא.',nameEl);
+    var digits=phoneEl.value.replace(/\D+/g,'');
+    if(digits.length<9||digits.length>15) return fail('מספר הטלפון לא נראה תקין. אפשר לבדוק אותו שוב?',phoneEl);
+
+    function release(){form.classList.remove('busy');if(btn){btn.disabled=false;btn.textContent=btnText;}}
+    form.classList.add('busy');
+    if(btn){btn.disabled=true;btn.textContent='שולח...';}
+
+    if(NOPHP){setTimeout(function(){release();succeed();},400);return;}
+
+    var data=new FormData(form);
+    data.append('t',String(loadedAt));
+    data.append('page',location.pathname);
+    fetch('contact.php',{method:'POST',body:data})
+      .then(function(r){return r.json().catch(function(){return {ok:r.ok};});})
+      .then(function(res){release();if(res&&res.ok)succeed();else fail((res&&res.error)||'השליחה נכשלה. אפשר להתקשר ל-054-3333265.');})
+      .catch(function(){release();fail('לא הצלחנו לשלוח כרגע. אפשר להתקשר ל-054-3333265 או לכתוב ל-alonsms73@gmail.com');});
+  });
+
+  // --- מתי להקפיץ ---
+  if(demo){ setTimeout(open,700); return; }
+  if(new Date()>=UNTIL) return;      // החג נגמר - לא מקפיצים
+  if(seen()) return;                 // פעם אחת לגולש
+  setTimeout(open,DELAY);
+})();
+</script>
+<!-- HANUKKA-POPUP-2026 end -->
 </body>
 </html>
