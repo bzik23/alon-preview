@@ -160,19 +160,49 @@
 
 <section class="section alt">
   <div class="container">
-    <img src="../assets/alon-lecture.jpg" alt="Alon Shemesh leading a workshop at a college" class="ws-photo reveal">
-    <p class="ws-photo-cap">Alon at a personal empowerment workshop at a college</p>
+    <style>
+    .ws-gallery{max-width:860px;margin:0 auto 40px}
+    .ws-gallery .split-frame.slider{aspect-ratio:3/2;border-radius:24px;background:#eef2ee}
+    </style>
+    <div class="ws-gallery reveal">
+      <div class="split-frame slider" data-slider data-interval="4000">
+        <div class="sl-slide on"><img src="../assets/ws-gallery-1.jpg" alt="Alon Shemesh and Miri Drori leading the 7 Keys to Love seminar in front of a Five Love Languages slide" width="1440" height="960"></div>
+        <div class="sl-slide"><img src="../assets/ws-gallery-2.jpg" alt="Alon Shemesh presenting the Five Love Languages at the relationship seminar" width="1440" height="960"></div>
+        <div class="sl-slide"><img src="../assets/ws-gallery-3.jpg" alt="Alon Shemesh holding up an inspiration card at the 7 Keys to Love workshop" width="1440" height="960"></div>
+        <div class="sl-slide"><img src="../assets/ws-gallery-4.jpg" alt="Seminar participants choosing inspiration cards spread out on the floor" width="1440" height="960"></div>
+        <div class="sl-slide"><img src="../assets/ws-gallery-5.jpg" alt="Participants bending down to pick a card in a group exercise at the workshop" width="1440" height="960"></div>
+        <div class="sl-slide"><img src="../assets/ws-gallery-6.jpg" alt="A hand reaching out to pick an inspiration card in an experiential exercise at the workshop" width="1440" height="960"></div>
+        <div class="sl-slide"><img src="../assets/ws-gallery-7.jpg" alt="Colorful inspiration cards spread out on a cloth at the relationship workshop" width="1440" height="960"></div>
+        <div class="sl-dots" role="tablist" aria-label="Switch between photos from the workshop">
+          <button type="button" role="tab" aria-label="Photo 1 from the workshop" class="on" aria-selected="true"></button>
+          <button type="button" role="tab" aria-label="Photo 2 from the workshop" aria-selected="false"></button>
+          <button type="button" role="tab" aria-label="Photo 3 from the workshop" aria-selected="false"></button>
+          <button type="button" role="tab" aria-label="Photo 4 from the workshop" aria-selected="false"></button>
+          <button type="button" role="tab" aria-label="Photo 5 from the workshop" aria-selected="false"></button>
+          <button type="button" role="tab" aria-label="Photo 6 from the workshop" aria-selected="false"></button>
+          <button type="button" role="tab" aria-label="Photo 7 from the workshop" aria-selected="false"></button>
+        </div>
+      </div>
+    </div>
     <div class="section-head reveal">
       <span class="eyebrow">My workshops</span>
-      <h2>Three workshops, one direction - forward</h2>
-      <p>Every workshop combines practical knowledge, experiential practice and tools that stay with participants the morning after. (Full content will be updated soon.)</p>
+      <h2>Four workshops, one direction - forward</h2>
+      <p>Every workshop combines practical knowledge, experiential practice and tools that stay with participants the morning after too.</p>
     </div>
 
+    <div class="card ws-card reveal" style="margin-bottom:24px">
+      <div class="ws-side has-img"><img src="../assets/ws-love-seminar.jpg" alt="A couple in open conversation in a green courtyard - keys to love workshop" loading="lazy" width="440" height="440"></div>
+      <div class="ws-body">
+        <h3>Keys to Love</h3>
+        <div class="ws-meta"><span>Experiential seminar</span><span>For couples and singles</span><span>Led by Alon Shemesh and Miri Drori</span></div>
+        <p>An experiential three-hour journey that can change the way you love: seven keys - from self-love and communication, through the five love languages, to tools for the stormy moments and a practical 30-day action plan.</p>
+      </div>
+    </div>
     <div class="card ws-card reveal" style="margin-bottom:24px">
       <div class="ws-side has-img"><img src="../assets/ws-crisis-growth.jpg" alt="A woman walking along a path at sunrise - from crisis to growth" loading="lazy" width="440" height="440"></div>
       <div class="ws-body">
         <h3>From Crisis to Growth</h3>
-        <div class="ws-meta"><span>Experiential workshop</span><span>Groups and organizations</span><span>Also taught at a college</span></div>
+        <div class="ws-meta"><span>Experiential workshop</span><span>Groups and organizations</span></div>
         <p>How do you turn the hardest moments in life into the strongest lever there is? A workshop on the strength hidden inside a crisis, with practical tools for growth, resilience and moving forward.</p>
       </div>
     </div>
@@ -417,6 +447,7 @@
 </div>
 
 <!-- ?v= is the only cache-buster we have: .htaccess caches js/css for a year -->
+<script src="../js/promo.js?v=2"></script>
 <script src="../js/site-en.js?v=6"></script>
 </body>
 </html>
